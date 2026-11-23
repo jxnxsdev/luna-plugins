@@ -1,0 +1,15 @@
+{
+	"name": "@jxnxsdev/player-tools",
+	"description": "e",
+	"author": {
+		"name": "jxnxsdev",
+		"url": "https://github.com/jxnxsdev",
+		"avatarUrl": ""
+	},
+	"main": "./src/index.ts",
+	"type": "module",
+	"dependencies": {
+		"@jxnxsdev/utils": "workspace:*",
+		"electron": "^36.9.5"
+	}
+}
